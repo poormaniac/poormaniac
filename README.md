@@ -1,38 +1,48 @@
 # Hi, I'm Trevor Smith 👋
 
-### Creative Leader | Empowering Leaders • Inspiring Creativity • Unlocking Potential • Bringing Vision to Life
+### Creative Leader • AI Explorer • Builder
 
-I enjoy exploring the intersection of creativity, leadership, technology, and AI.
+I believe creativity and technology are at their best when they help people flourish.
 
-For nearly 30 years I've helped organizations turn vision into reality by cultivating healthy teams, developing leaders, and creating environments where people and ideas can flourish. Whether through branding, communication, media, technology, or creative systems, my goal has always been the same: help people grow and help organizations communicate with clarity and purpose.
-
----
-
-## 🌱 Currently Exploring
-
-- Artificial Intelligence & Creative Workflows
-- Human-Centered Technology
-- Creative Leadership
-- Design Systems
-- Automation
-- Team Development
+For nearly 30 years I've helped organizations turn vision into reality by cultivating healthy teams, developing leaders, and building creative systems that help people do their best work. Whether through branding, communication, media, technology, or AI, I'm energized by solving meaningful problems and creating environments where people and ideas can thrive.
 
 ---
 
-## 🚀 Current Projects
+## 🚀 What I'm Building
 
 ### 🧠 NeuroMe
-An AI-powered executive assistant designed to help neurodiverse individuals reduce cognitive load, strengthen executive function, and work from their strengths.
+An executive assistant designed to reduce cognitive load for neurodiverse thinkers by combining practical systems with AI to support executive function and personal growth.
 
 ### 🪰 Pestaurant
-A lighthearted strategy game exploring gameplay design, AI-assisted development, UX, and creative problem solving.
+A strategy game exploring AI-assisted development, game design, user experience, and creative problem solving.
 
-### 🎵 Eezy Tracks
-A worship team rehearsal platform focused on simplifying practice, organization, and preparation for musicians and leaders.
+### 🎵 Trak-EZ
+A rehearsal platform that helps worship teams simplify planning, preparation, and collaboration so they can focus more on people than logistics.
 
 ---
 
-## 🛠️ Tools I Enjoy
+## 🌱 What I'm Exploring
+
+- Artificial Intelligence
+- Creative Systems
+- Human-Centered Technology
+- Automation
+- Creative Leadership
+- Team Development
+- Design Thinking
+- GitHub & Modern Development Workflows
+
+---
+
+## 💡 Why I Build
+
+I believe creativity and technology should remove barriers—not create them.
+
+Whether I'm exploring AI, designing workflows, or leading teams, my goal is the same: help people work with greater clarity, unlock their potential, and bring meaningful ideas to life.
+
+---
+
+## 🛠️ Tools I Use
 
 - GitHub
 - Codex
@@ -41,27 +51,26 @@ A worship team rehearsal platform focused on simplifying practice, organization,
 - Figma
 - HTML / CSS
 - Git
-- AI Image Generation
-- Creative Automation
+- AI Creative Tools
 
 ---
 
-## 💭 Leadership Philosophy
+## 🌟 Leadership Philosophy
 
 > Helping people discover their strengths—and watching them succeed—is one of the greatest privileges of leadership.
 
-I believe healthy leaders cultivate healthy environments where people, ideas, and teams can flourish.
+Healthy leaders cultivate healthy environments where people, ideas, and teams can flourish.
 
 ---
 
-## 📫 Let's Connect
+## 🤝 Let's Connect
 
 I'm always interested in conversations about:
 
 - Creative Leadership
-- AI
-- Design
+- AI & Emerging Technology
 - Innovation
+- Design
 - Team Development
-- Technology
 - Building Better Systems
+- Human-Centered Creativity
