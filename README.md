@@ -4,8 +4,7 @@
 
 I believe creativity and technology are at their best when they help people flourish.
 
-For nearly 30 years I've helped organizations turn vision into reality by cultivating healthy teams, developing leaders, and building creative systems that help people do their best work. Whether through branding, communication, media, technology, or AI, I'm energized by solving meaningful problems and creating environments where people and ideas can thrive.
-
+For nearly 30 years I've helped organizations turn vision into reality by cultivating healthy teams, developing leaders, and building creative systems that help people do their best work. Whether through branding, communication, media, technology, or AI, I’m energized by helping people solve meaningful problems and creating environments where people and ideas can thrive.
 ---
 
 ## 🚀 What I'm Building
